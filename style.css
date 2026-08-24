@@ -24,3 +24,49 @@ section {
   padding: 60px 30px;
   border-bottom: 1px solid #ddd;
 }
+.lista-itens {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+}
+ 
+.lista-itens li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #1c1c1c;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+ 
+.lista-itens li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+}
+ 
+.lista-itens li img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #333; 
+}
+ 
+.lista-itens .texto h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: #fff;
+}
+ 
+.lista-itens .texto p {
+  margin: 0;
+  font-size: 14px;
+  color: #bbb;
+  line-height: 1.4;
+}
